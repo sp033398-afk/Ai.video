@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>AI Video Generator</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body {
+      font-family: Arial;
+      background: #0f172a;
+      color: white;
+      text-align: center;
+      padding: 50px;
+    }
+
+    h1 {
+      color: #38bdf8;
+    }
+
+    input, button {
+      padding: 10px;
+      margin: 10px;
+      border-radius: 8px;
+      border: none;
+    }
+
+    button {
+      background: #38bdf8;
+      color: black;
+      cursor: pointer;
+    }
+
+    .box {
+      background: #1e293b;
+      padding: 20px;
+      border-radius: 12px;
+      display: inline-block;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="box">
+    <h1>🎬 AI Video Generator</h1>
+    <p>Upload image and generate video</p>
+
+    <input type="file" />
+    <br>
+    <button onclick="generate()">Generate Video</button>
+
+    <p id="msg"></p>
+  </div>
+
+  <script>
+    function generate() {
+      document.getElementById("msg").innerText = "⏳ Generating video... (Demo only)";
+    }
+  </script>
+
+</body>
+</html>
